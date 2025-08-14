@@ -77,8 +77,8 @@ export default function LoginForm({ onLogin }: LoginFormProps) {
                 required
                 value={formData.clientCode}
                 onChange={handleInputChange('clientCode')}
-                className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm"
-                placeholder="Ingresa tu código de cliente"
+                className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm text-gray-900"
+                placeholder="Ej: 123456789"
               />
             </div>
             
@@ -93,8 +93,8 @@ export default function LoginForm({ onLogin }: LoginFormProps) {
                 required
                 value={formData.username}
                 onChange={handleInputChange('username')}
-                className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm"
-                placeholder="Ingresa tu usuario"
+                className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm text-gray-900"
+                placeholder="Tu nombre de usuario"
               />
             </div>
             
@@ -109,8 +109,8 @@ export default function LoginForm({ onLogin }: LoginFormProps) {
                 required
                 value={formData.password}
                 onChange={handleInputChange('password')}
-                className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm"
-                placeholder="Ingresa tu contraseña"
+                className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm text-gray-900"
+                placeholder="Tu contraseña segura"
               />
             </div>
           </div>
