@@ -56,8 +56,8 @@ describe('LoginForm', () => {
     const loginButton = screen.getByRole('button', { name: /iniciar sesión/i })
     
     await user.type(clientCodeInput, '12345')
-    await user.type(usernameInput, 'testuser')
-    await user.type(passwordInput, 'password123')
+    await user.type(usernameInput, 'usuario_prueba')
+    await user.type(passwordInput, 'contraseña123')
     
     expect(loginButton).toBeEnabled()
   })
@@ -74,16 +74,16 @@ describe('LoginForm', () => {
     const loginButton = screen.getByRole('button', { name: /iniciar sesión/i })
     
     await user.type(clientCodeInput, '12345')
-    await user.type(usernameInput, 'testuser')
-    await user.type(passwordInput, 'password123')
+    await user.type(usernameInput, 'usuario_prueba')
+    await user.type(passwordInput, 'contraseña123')
     
     await user.click(loginButton)
     
     expect(mockLogin).toHaveBeenCalledTimes(1)
     expect(mockLogin).toHaveBeenCalledWith({
       clientCode: '12345',
-      username: 'testuser',
-      password: 'password123'
+      username: 'usuario_prueba',
+      password: 'contraseña123'
     })
   })
 
@@ -98,8 +98,8 @@ describe('LoginForm', () => {
     
     // Fill all fields
     await user.type(clientCodeInput, '12345')
-    await user.type(usernameInput, 'testuser')
-    await user.type(passwordInput, 'password123')
+    await user.type(usernameInput, 'usuario_prueba')
+    await user.type(passwordInput, 'contraseña123')
     
     expect(loginButton).toBeEnabled()
     
