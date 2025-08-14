@@ -36,12 +36,20 @@ export default function LoginForm({ onLogin }: LoginFormProps) {
 
   const handleSubmit = (event: React.FormEvent) => {
     event.preventDefault()
-    if (isFormValid() && onLogin) {
-      onLogin({
+    if (isFormValid()) {
+      const loginData = {
         clientCode: formData.clientCode,
         username: formData.username,
         password: formData.password
-      })
+      }
+      
+      if (onLogin) {
+        onLogin(loginData)
+      } else {
+        // Solo mostrar alert si no hay función onLogin externa
+        console.log('Login attempt with:', loginData);
+        alert(`Bienvenido! Cliente: ${loginData.clientCode}, Usuario: ${loginData.username}`);
+      }
     }
   }
 
