@@ -41,7 +41,7 @@ describe('LoginForm', () => {
     const loginButton = screen.getByRole('button', { name: /iniciar sesión/i })
     
     await user.type(clientCodeInput, '12345')
-    await user.type(usernameInput, 'testuser')
+    await user.type(usernameInput, 'usuario_prueba')
     
     expect(loginButton).toBeDisabled()
   })
